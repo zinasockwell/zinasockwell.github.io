@@ -7,16 +7,17 @@
   <meta name="description" content="Zina Sockwell: program leader, Columbia MBA candidate (May 2027), seeking a role in economic and community development.">
   <style>
     :root {
-      --sand: #FFF6EA;
-      --cream: #FFFBF5;
-      --sunflower: #F4B942;
-      --apricot: #F59E6B;
-      --coral: #E76F51;
-      --terracotta: #B4482A;
-      --teal: #1F6F78;
-      --ink: #2B2118;
-      --muted: #6B5B4E;
-      --line: #EBD9C6;
+      --sand: #F7FCEB;
+      --cream: #FFFFFA;
+      --chartreuse: #D7F24B;
+      --lilac: #E6DBFA;
+      --sky: #D3EDFA;
+      --blush: #FFDCEB;
+      --plum: #6B3A7D;
+      --green: #3F6B1E;
+      --ink: #1E2A1F;
+      --muted: #55634F;
+      --line: #DDE8C8;
       --max: 960px;
     }
 
@@ -39,14 +40,14 @@
     }
 
     h1, h2, h3 {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
       line-height: 1.2;
       margin: 0;
       font-weight: 700;
     }
 
-    a { color: var(--teal); }
-    a:hover { color: var(--terracotta); }
+    a { color: var(--green); }
+    a:hover { color: var(--plum); }
     a:focus-visible, .tile:focus-visible {
       outline: 3px solid var(--sunflower);
       outline-offset: 3px;
@@ -77,7 +78,7 @@
       padding-bottom: 8px;
     }
     .brand {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
       font-weight: 700;
       font-size: 1.1rem;
       color: var(--ink);
@@ -101,22 +102,26 @@
     }
     .topbar nav a:hover,
     .topbar nav a[aria-current="true"] {
-      background: var(--sunflower);
+      background: var(--chartreuse);
       color: var(--ink);
     }
 
     /* Hero */
     .hero {
-      background: var(--cream);
-      border-bottom: 6px solid var(--sunflower);
-      padding: 64px 0 56px;
+      background:
+        radial-gradient(circle at 12% 18%, var(--blush) 0, transparent 40%),
+        radial-gradient(circle at 88% 12%, var(--lilac) 0, transparent 42%),
+        radial-gradient(circle at 80% 95%, var(--sky) 0, transparent 38%),
+        linear-gradient(180deg, #FDFFF2, var(--sand));
+      border-bottom: 6px solid var(--chartreuse);
+      padding: 64px 0 0;
     }
     .eyebrow {
       font-size: 0.8rem;
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--terracotta);
+      color: var(--plum);
       margin: 0 0 12px;
     }
     .hero h1 {
@@ -147,8 +152,32 @@
       font-weight: 500;
     }
     .pill:hover {
-      border-color: var(--teal);
-      color: var(--teal);
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    /* Hero photo: small portrait beside the intro text */
+    .hero-inner {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .hero-text { flex: 1 1 auto; min-width: 0; }
+    .hero-photo {
+      flex: 0 0 360px;
+      margin: 0;
+      align-self: flex-end;
+    }
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 50% 50%;
+    }
+    @media (max-width: 700px) {
+      .hero-inner { flex-direction: column; align-items: flex-start; gap: 18px; }
+      .hero-photo { order: -1; flex: none; width: 270px; }
     }
 
     /* Tiles */
@@ -167,25 +196,25 @@
       border-radius: 12px;
       background: var(--cream);
       border: 1px solid var(--line);
-      border-top: 6px solid var(--sunflower);
+      border-top: 6px solid var(--chartreuse);
       color: var(--ink);
       text-decoration: none;
     }
     .tile:hover {
-      border-color: var(--teal);
+      border-color: var(--green);
       color: var(--ink);
     }
-    .tile.t2 { border-top-color: var(--apricot); }
-    .tile.t3 { border-top-color: var(--teal); }
-    .tile.t4 { border-top-color: var(--coral); }
+    .tile.t2 { border-top-color: var(--lilac); }
+    .tile.t3 { border-top-color: var(--sky); }
+    .tile.t4 { border-top-color: var(--blush); }
     .tile .num {
       font-size: 0.8rem;
       font-weight: 600;
-      color: var(--terracotta);
+      color: var(--plum);
     }
     .tile h3 { font-size: 1.2rem; }
     .tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
-    .tile .arrow { margin-top: auto; color: var(--teal); font-weight: 600; font-size: 0.93rem; }
+    .tile .arrow { margin-top: auto; color: var(--green); font-weight: 600; font-size: 0.93rem; }
 
     /* Content sections */
     section.content {
@@ -198,11 +227,11 @@
       gap: 12px;
       margin-bottom: 20px;
       padding-bottom: 10px;
-      border-bottom: 2px solid var(--sunflower);
+      border-bottom: 2px solid var(--chartreuse);
     }
     .section-head .num {
-      font-family: Georgia, "Times New Roman", serif;
-      color: var(--terracotta);
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--plum);
       font-weight: 700;
     }
     .section-head h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
@@ -216,7 +245,7 @@
     }
     .card p { margin: 0 0 10px; }
     .card p:last-child { margin-bottom: 0; }
-    .summary { border-left: 5px solid var(--apricot); font-size: 1.05rem; }
+    .summary { border-left: 5px solid var(--lilac); font-size: 1.05rem; }
 
     .role-head {
       display: flex;
@@ -227,12 +256,12 @@
       margin-bottom: 6px;
     }
     .role-head .org {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
       font-size: 1.15rem;
       font-weight: 700;
     }
     .role-head .place { color: var(--muted); font-size: 0.92rem; }
-    .title-line { color: var(--teal); font-weight: 600; margin-bottom: 10px; }
+    .title-line { color: var(--green); font-weight: 600; margin-bottom: 10px; }
     .title-line span { color: var(--muted); font-weight: 400; }
 
     ul.bullets { margin: 0; padding-left: 20px; }
@@ -257,7 +286,7 @@
     }
     .label {
       font-weight: 600;
-      color: var(--terracotta);
+      color: var(--plum);
       font-size: 0.9rem;
     }
 
@@ -274,6 +303,28 @@
       font-size: 0.92rem;
       font-weight: 600;
     }
+
+    /* Portfolio */
+    .intro { color: var(--muted); margin: 0 0 16px; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .project-card {
+      display: block;
+      padding: 20px;
+      border-radius: 12px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--lilac);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .project-card:hover { border-color: var(--green); color: var(--ink); }
+    .project-card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .project-card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    .empty { color: var(--muted); font-style: italic; margin: 0; }
 
     footer {
       margin-top: 56px;
@@ -308,6 +359,7 @@
           <li><a href="#experience">Experience</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#additional">Additional</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
         </ul>
       </nav>
     </div>
@@ -316,7 +368,8 @@
   <main id="top">
 
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
         <p class="eyebrow">Program leader &middot; Columbia MBA &middot; Economic and community development</p>
         <h1 id="hero-title">Zina Sockwell</h1>
         <p class="lede">Program leader with 9 years of experience, currently managing a $1M program portfolio and advising CEOs of midsized companies on business operations and growth.</p>
@@ -324,6 +377,10 @@
           <a class="pill" href="https://www.linkedin.com/in/zinasockwell/" target="_blank" rel="noopener">LinkedIn</a>
           <a class="pill" href="https://zina.github.io" target="_blank" rel="noopener">GitHub</a>
         </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="images/zina-cutout.png" alt="Portrait of Zina Sockwell smiling, with long curly dark hair and a cream wrap top.">
+        </figure>
       </div>
     </section>
 
@@ -462,6 +519,25 @@
           <p class="label">Volunteer experience</p>
           <p>Working Member-Owner, Greene Hill Food Co-op</p>
         </div>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <!-- 05 Portfolio -->
+    <section class="content wrap" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-head">
+        <span class="num">05</span>
+        <h2 id="portfolio-title">Digital tool portfolio</h2>
+      </div>
+      <p class="intro">Digital tools and projects I have built.</p>
+      <div class="gallery">
+        <!-- To add a project, copy this card, then fill in the name, link, and description:
+        <a class="project-card" href="https://example.com">
+          <h3>Project name</h3>
+          <p>One-line description.</p>
+        </a>
+        -->
+        <p class="empty">Projects will be added here soon.</p>
       </div>
       <a class="back-top" href="#top">&uarr; Back to top</a>
     </section>

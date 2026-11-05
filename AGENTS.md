@@ -32,7 +32,7 @@ Local, reversible edits to the files in this folder (creating or editing HTML, C
 
 ## Content accuracy
 
-- The CV is the source of truth. Copy facts exactly: titles, dates, figures ($1M, 9.7/10.0, $150K+, 30%, 60+ hours, ~15 capstone projects), and names.
+- The CV is the source of truth. Copy facts exactly: titles, dates, figures ($1M, $150K+, 30%, 60+ hours, ~15 capstone projects), and names.
 - Keep the CV's section order: Professional Summary, Experience, Education, Additional Information.
 - When in doubt, quote the CV rather than paraphrase.
 
@@ -44,8 +44,8 @@ Written content (site copy, commit messages, summaries to Zina):
 - Use sentence case for headings and UI labels.
 
 Design:
-- Professional but stylish. Generous whitespace, one serif display face for headings, one sans-serif face for body text.
-- Warm summer palette: sand background, sunflower, apricot, coral, and a deep teal accent for links and focus states. Keep contrast readable (WCAG AA for body text).
+- Professional but stylish. Generous whitespace, one sans-serif face for headings and body text, with size and weight creating the hierarchy.
+- Light spring palette: mint-cream background, chartreuse accents, soft lilac, sky, and blush tints, deep green for links and focus states, and plum for small labels. Keep contrast readable (WCAG AA for body text). Chartreuse is for accents only, never body text.
 - Simple navigation: one top bar with section links, and tiles on the home page that jump to each section.
 - Mobile first. No horizontal scrolling at phone width.
 - Semantic HTML (`header`, `nav`, `main`, `section`, `footer`), alt text on any image, visible focus styles, and `prefers-reduced-motion` respected.
