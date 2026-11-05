@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zina Sockwell</title>
+  <meta name="description" content="Zina Sockwell: program leader, Columbia MBA candidate (May 2027), seeking a role in economic and community development.">
+  <style>
+    :root {
+      --sand: #FFF6EA;
+      --cream: #FFFBF5;
+      --sunflower: #F4B942;
+      --apricot: #F59E6B;
+      --coral: #E76F51;
+      --terracotta: #B4482A;
+      --teal: #1F6F78;
+      --ink: #2B2118;
+      --muted: #6B5B4E;
+      --line: #EBD9C6;
+      --max: 960px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+    body {
+      margin: 0;
+      background: var(--sand);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.2;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    a { color: var(--teal); }
+    a:hover { color: var(--terracotta); }
+    a:focus-visible, .tile:focus-visible {
+      outline: 3px solid var(--sunflower);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Top navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--cream);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 56px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .topbar nav ul {
+      list-style: none;
+      display: flex;
+      gap: 4px;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+    .topbar nav a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .topbar nav a:hover,
+    .topbar nav a[aria-current="true"] {
+      background: var(--sunflower);
+      color: var(--ink);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--cream);
+      border-bottom: 6px solid var(--sunflower);
+      padding: 64px 0 56px;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin: 0 0 12px;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      letter-spacing: -0.01em;
+    }
+    .hero .lede {
+      margin: 18px 0 0;
+      max-width: 640px;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--sand);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .pill:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    /* Tiles */
+    .tiles-section { padding: 40px 16px 8px; }
+    .tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+    .tile {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-height: 140px;
+      padding: 20px;
+      border-radius: 12px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-top: 6px solid var(--sunflower);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .tile:hover {
+      border-color: var(--teal);
+      color: var(--ink);
+    }
+    .tile.t2 { border-top-color: var(--apricot); }
+    .tile.t3 { border-top-color: var(--teal); }
+    .tile.t4 { border-top-color: var(--coral); }
+    .tile .num {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--terracotta);
+    }
+    .tile h3 { font-size: 1.2rem; }
+    .tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    .tile .arrow { margin-top: auto; color: var(--teal); font-weight: 600; font-size: 0.93rem; }
+
+    /* Content sections */
+    section.content {
+      padding: 48px 16px 0;
+      scroll-margin-top: 70px;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--sunflower);
+    }
+    .section-head .num {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+    .section-head h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
+
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    .card p { margin: 0 0 10px; }
+    .card p:last-child { margin-bottom: 0; }
+    .summary { border-left: 5px solid var(--apricot); font-size: 1.05rem; }
+
+    .role-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 4px 16px;
+      margin-bottom: 6px;
+    }
+    .role-head .org {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+    .role-head .place { color: var(--muted); font-size: 0.92rem; }
+    .title-line { color: var(--teal); font-weight: 600; margin-bottom: 10px; }
+    .title-line span { color: var(--muted); font-weight: 400; }
+
+    ul.bullets { margin: 0; padding-left: 20px; }
+    ul.bullets li { margin-bottom: 8px; }
+    ul.bullets li:last-child { margin-bottom: 0; }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .edu-grid .card { margin-bottom: 0; }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--sand);
+      border: 1px solid var(--line);
+      margin: 2px 4px 2px 0;
+    }
+    .label {
+      font-weight: 600;
+      color: var(--terracotta);
+      font-size: 0.9rem;
+    }
+
+    .info-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .info-list .card { margin-bottom: 0; }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding: 24px 16px 36px;
+      border-top: 1px solid var(--line);
+      background: var(--cream);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 44px 0 40px; }
+      .card { padding: 18px; }
+      .topbar nav a { padding: 6px 9px; font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#top">Zina Sockwell</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#summary">Summary</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#additional">Additional</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow">Program leader &middot; Columbia MBA &middot; Economic and community development</p>
+        <h1 id="hero-title">Zina Sockwell</h1>
+        <p class="lede">Program leader with 9 years of experience, currently managing a $1M program portfolio and advising CEOs of midsized companies on business operations and growth.</p>
+        <div class="links">
+          <a class="pill" href="https://www.linkedin.com/in/zinasockwell/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="pill" href="https://zina.github.io" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="tiles-section wrap" aria-label="Jump to a section">
+      <div class="tiles">
+        <a class="tile t1" href="#summary">
+          <span class="num">01</span>
+          <h3>Professional summary</h3>
+          <p>Who I am and what I'm working toward.</p>
+          <span class="arrow">Read &rarr;</span>
+        </a>
+        <a class="tile t2" href="#experience">
+          <span class="num">02</span>
+          <h3>Experience</h3>
+          <p>Columbia Business School and Intuit.</p>
+          <span class="arrow">Read &rarr;</span>
+        </a>
+        <a class="tile t3" href="#education">
+          <span class="num">03</span>
+          <h3>Education</h3>
+          <p>Columbia MBA (2027) and Columbia College (2017).</p>
+          <span class="arrow">Read &rarr;</span>
+        </a>
+        <a class="tile t4" href="#additional">
+          <span class="num">04</span>
+          <h3>Additional information</h3>
+          <p>Tools and volunteer work.</p>
+          <span class="arrow">Read &rarr;</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 01 Professional summary -->
+    <section class="content wrap" id="summary" aria-labelledby="summary-title">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2 id="summary-title">Professional summary</h2>
+      </div>
+      <div class="card summary">
+        <p>Program leader with 9 years of experience, currently managing a $1M program portfolio and advising CEOs of midsized companies on business operations and growth. Columbia MBA candidate (May 2027) with real estate finance and development coursework; COO of a student-led impact debt fund. Seeking a role in economic and community development.</p>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <!-- 02 Experience -->
+    <section class="content wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-head">
+        <span class="num">02</span>
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <article class="card">
+        <div class="role-head">
+          <span class="org">Columbia Business School, Jerome A. Chazen Institute for Global Business</span>
+          <span class="place">New York, NY</span>
+        </div>
+        <p class="title-line">Senior Associate Director <span>(2025-Present)</span> &middot; Associate Director <span>(2022-2024)</span> &middot; Program Manager <span>(2019-2022)</span></p>
+        <ul class="bullets">
+          <li>Direct the end-to-end execution of a $1M portfolio of executive training programs for CEOs of midsized companies worldwide, aligning faculty, global partners, and internal teams around scalability and operational sustainability</li>
+          <li>Act as internal consultant to the Institute team, identifying workflow and tooling improvements, leading process improvement workshops, and creating a team guide to process mapping</li>
+          <li>Led redesign of the ECLA (Latin America) strategic growth project with faculty, diagnosing an inconsistent curriculum and implementing a scalable framework that increased peer interaction and satisfaction while reducing delivery costs by over 30%; now leading the next iteration with new case studies, MBA student participation, and generative AI feedback tools</li>
+          <li>Own recruitment and admissions: develop marketing and admissions assets, define eligibility criteria, establish organizational partnerships and sponsorships, and interview/vet all candidates</li>
+          <li>Serve as an embedded advisor on ~15 capstone projects annually (one per company): scope each engagement, connect participants with faculty, experts, and peers, and coach CEOs through regular check-ins and presentations to drive company growth</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="role-head">
+          <span class="org">Intuit, QuickBooks</span>
+          <span class="place">Mountain View, CA</span>
+        </div>
+        <p class="title-line">Senior Customer Experience Specialist <span>(2018-2019)</span> &middot; Customer Experience Specialist <span>(2017-2018)</span></p>
+        <ul class="bullets">
+          <li>Partnered with cross-functional product teams to reduce churn and support contacts for small business customers, saving $150K+ annually; synthesized user interviews and support transcripts into data-driven recommendations for product leaders</li>
+          <li>Facilitated 60+ hours of design thinking workshops with internal and external groups as an Innovation Catalyst, applying structured problem-solving to customer and product challenges</li>
+        </ul>
+      </article>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <!-- 03 Education -->
+    <section class="content wrap" id="education" aria-labelledby="education-title">
+      <div class="section-head">
+        <span class="num">03</span>
+        <h2 id="education-title">Education</h2>
+      </div>
+
+      <div class="edu-grid">
+        <article class="card">
+          <div class="role-head">
+            <span class="org">Columbia Business School</span>
+            <span class="place">New York, NY</span>
+          </div>
+          <p class="title-line">MBA, Executive Program <span>&middot; Expected: May 2027</span></p>
+          <p><span class="label">Leadership:</span> COO, LEO Impact Fund (2026-27); lead a team of 3 AVPs at a student-led impact debt fund, driving digital transformation, AI adoption, operational efficiency, and community initiatives</p>
+          <p><span class="label">Membership:</span> Real Estate Association</p>
+          <p><span class="label">Selected coursework:</span></p>
+          <p>
+            <span class="tag">Real Estate Finance</span>
+            <span class="tag">Real Estate Development</span>
+            <span class="tag">Python for MBAs (building AI tools and agents)</span>
+            <span class="tag">Operations Strategy</span>
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="role-head">
+            <span class="org">Columbia University, Columbia College</span>
+            <span class="place">New York, NY</span>
+          </div>
+          <p class="title-line">BA, Sociology <span>&middot; May 2017</span></p>
+        </article>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+    <!-- 04 Additional information -->
+    <section class="content wrap" id="additional" aria-labelledby="additional-title">
+      <div class="section-head">
+        <span class="num">04</span>
+        <h2 id="additional-title">Additional information</h2>
+      </div>
+
+      <div class="info-list">
+        <div class="card">
+          <p class="label">Tools</p>
+          <p>
+            <span class="tag">Generative AI (Gemini, NotebookLM, Claude Code)</span>
+            <span class="tag">Excel</span>
+            <span class="tag">PowerPoint</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Qualtrics</span>
+          </p>
+        </div>
+        <div class="card">
+          <p class="label">Volunteer experience</p>
+          <p>Working Member-Owner, Greene Hill Food Co-op</p>
+        </div>
+      </div>
+      <a class="back-top" href="#top">&uarr; Back to top</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Zina Sockwell</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script>
+    // Mark the current section in the top navigation.
+    (function () {
+      var links = document.querySelectorAll('.topbar nav a');
+      var map = {};
+      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+      if (!('IntersectionObserver' in window)) return;
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var link = map[entry.target.id];
+          if (!link || !entry.isIntersecting) return;
+          links.forEach(function (l) { l.removeAttribute('aria-current'); });
+          link.setAttribute('aria-current', 'true');
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    })();
+  </script>
+
+</body>
+</html>
