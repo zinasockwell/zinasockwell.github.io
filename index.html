@@ -5,6 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zina Sockwell</title>
   <meta name="description" content="Zina Sockwell: program leader, Columbia MBA candidate (May 2027), seeking a role in economic and community development.">
+  <meta name="theme-color" content="#D7F24B">
+  <link rel="canonical" href="https://zinasockwell.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D7F24B'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%232E1140'%3EZ%3C/text%3E%3C/svg%3E">
+
+  <!-- Link previews (Open Graph and Twitter) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zina Sockwell">
+  <meta property="og:title" content="Zina Sockwell">
+  <meta property="og:description" content="Program leader, Columbia MBA candidate (May 2027), seeking a role in economic and community development.">
+  <meta property="og:url" content="https://zinasockwell.github.io/">
+  <meta property="og:image" content="https://zinasockwell.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zina Sockwell">
+  <meta name="twitter:description" content="Program leader, Columbia MBA candidate (May 2027), seeking a role in economic and community development.">
+  <meta name="twitter:image" content="https://zinasockwell.github.io/images/og-image.jpg">
+
+  <!-- Structured data: who this page describes -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zina Sockwell",
+    "url": "https://zinasockwell.github.io/",
+    "image": "https://zinasockwell.github.io/images/og-image.jpg",
+    "jobTitle": "Senior Associate Director",
+    "worksFor": { "@type": "Organization", "name": "Columbia Business School" },
+    "alumniOf": [
+      { "@type": "EducationalOrganization", "name": "Columbia Business School" },
+      { "@type": "EducationalOrganization", "name": "Columbia University" }
+    ],
+    "sameAs": ["https://www.linkedin.com/in/zinasockwell/"]
+  }
+  </script>
   <style>
     :root {
       --sand: #F7FCEB;
@@ -14,6 +49,7 @@
       --sky: #D3EDFA;
       --blush: #FFDCEB;
       --plum: #6B3A7D;
+      --purple-dark: #2E1140;
       --green: #3F6B1E;
       --ink: #1E2A1F;
       --muted: #55634F;
@@ -81,7 +117,7 @@
       font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
       font-weight: 700;
       font-size: 1.1rem;
-      color: var(--ink);
+      color: var(--purple-dark);
       text-decoration: none;
     }
     .topbar nav ul {
@@ -125,6 +161,7 @@
       margin: 0 0 12px;
     }
     .hero h1 {
+      color: var(--purple-dark);
       font-size: clamp(2.4rem, 7vw, 4rem);
       letter-spacing: -0.01em;
     }
@@ -212,7 +249,33 @@
       font-weight: 600;
       color: var(--plum);
     }
-    .tile h3 { font-size: 1.2rem; }
+    .tile-title { display: block; font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
+
+    /* Accessibility helpers */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -100px;
+      z-index: 20;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: var(--chartreuse);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; }
     .tile p { margin: 0; color: var(--muted); font-size: 0.93rem; }
     .tile .arrow { margin-top: auto; color: var(--green); font-weight: 600; font-size: 0.93rem; }
 
@@ -350,6 +413,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#top">Skip to content</a>
+
   <header class="topbar">
     <div class="wrap">
       <a class="brand" href="#top">Zina Sockwell</a>
@@ -374,41 +439,42 @@
         <h1 id="hero-title">Zina Sockwell</h1>
         <p class="lede">Program leader with 9 years of experience, currently managing a $1M program portfolio and advising CEOs of midsized companies on business operations and growth.</p>
         <div class="links">
-          <a class="pill" href="https://www.linkedin.com/in/zinasockwell/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="pill" href="https://zina.github.io" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill" href="https://www.linkedin.com/in/zinasockwell/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="pill" href="https://github.com/zinasockwell" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
         </div>
         <figure class="hero-photo">
-          <img src="images/zina-cutout.png" alt="Portrait of Zina Sockwell smiling, with long curly dark hair and a cream wrap top.">
+          <img src="images/zina-cutout.webp" alt="Portrait of Zina Sockwell smiling, with long curly dark hair and a cream wrap top.">
         </figure>
       </div>
     </section>
 
     <div class="tiles-section wrap" aria-label="Jump to a section">
+      <h2 class="sr-only">Jump to a section</h2>
       <div class="tiles">
         <a class="tile t1" href="#summary">
           <span class="num">01</span>
-          <h3>Professional summary</h3>
+          <span class="tile-title">Professional summary</span>
           <p>Who I am and what I'm working toward.</p>
-          <span class="arrow">Read &rarr;</span>
+          <span class="arrow" aria-hidden="true">Read &rarr;</span>
         </a>
         <a class="tile t2" href="#experience">
           <span class="num">02</span>
-          <h3>Experience</h3>
+          <span class="tile-title">Experience</span>
           <p>Columbia Business School and Intuit.</p>
-          <span class="arrow">Read &rarr;</span>
+          <span class="arrow" aria-hidden="true">Read &rarr;</span>
         </a>
         <a class="tile t3" href="#education">
           <span class="num">03</span>
-          <h3>Education</h3>
+          <span class="tile-title">Education</span>
           <p>Columbia MBA (2027) and Columbia College (2017).</p>
-          <span class="arrow">Read &rarr;</span>
+          <span class="arrow" aria-hidden="true">Read &rarr;</span>
         </a>
         <a class="tile t4" href="#additional">
           <span class="num">04</span>
-          <h3>Additional information</h3>
+          <span class="tile-title">Additional information</span>
           <p>Tools and volunteer work.</p>
-          <span class="arrow">Read &rarr;</span>
+          <span class="arrow" aria-hidden="true">Read &rarr;</span>
         </a>
       </div>
     </div>
@@ -537,7 +603,10 @@
           <p>One-line description.</p>
         </a>
         -->
-        <p class="empty">Projects will be added here soon.</p>
+        <a class="project-card" href="https://github.com/zinasockwell/notion-ai-agents" target="_blank" rel="noopener">
+          <h3>Notion AI agents</h3>
+          <p>Final project for Python for MBAs. Three Python agents that add and edit Notion tasks, build a weekly summary of urgent tasks, events, and meetings, and take plain-English requests through Claude.<span class="sr-only"> (opens in a new tab)</span></p>
+        </a>
       </div>
       <a class="back-top" href="#top">&uarr; Back to top</a>
     </section>

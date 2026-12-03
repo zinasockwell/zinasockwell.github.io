@@ -2,3 +2,7 @@ Sockwell, Zina_27.pdf
 20230711_082429_195.jpg
 .DS_Store
 images/zina.jpg
+
+# Raw project source: contains API keys and private fund data. Never publish.
+Portfolio/
+portfolio/
